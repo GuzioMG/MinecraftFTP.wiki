@@ -1,5 +1,3 @@
-# Navigating the FS
-
 Navigation is done, like on most OSs, via the `cd` command. The command, however, functions a bit differently compared to the `cd` command on Windows or Linux you might be familiar with. On top of that, we also provide the standard `pwd` and [`ls`](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2) to help with navigation.
 
 ## The PWD command
