@@ -6,7 +6,7 @@ _**Here's the list of all available pages:**_
 
 #### Reading Data
 
-* [Navigating the FS](https://github.com/GuzioMG/MinecraftFTP/wiki/Filesystem-Navigation)
+* [Navigating the FS](https://github.com/GuzioMG/MinecraftFTP/wiki/cd-pwd)
 
 * [Getting contents of stuff](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
