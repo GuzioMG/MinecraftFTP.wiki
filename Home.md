@@ -6,32 +6,34 @@ _**Here's the list of all available pages:**_
 
 #### Reading Data
 
-* Navigating the FS
+* [Navigating the FS](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
-* Getting contents of stuff
+* [Getting contents of stuff](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
 #### File Magamnent
 
-* Moving things
+* [Moving things](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
-* Copying things
+* [Copying things](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
-* Removing things
+* [Removing things](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
 #### Writing Data
 
-* Downloading files from the web
+* [Downloading files from the web](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
-* Editing files
+* [Editing files](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD1)
 
-* Unzipping
+* [Unzipping](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD1)
 
 ### Lists of things
 
-* Command list
+* [Command list](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
-* Permission list
+* [Permission list](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
 
 ### Developer's documentation
 
-* API docs
+* [API docs](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD1)
+
+* [CONTRIBUTING.md](https://github.com/GuzioMG/MinecraftFTP/blob/master/CONTRIBUTING.md)
