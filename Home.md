@@ -22,9 +22,9 @@ _**Here's a list of all available pages:**_
 
 * [Downloading files from the web](https://github.com/GuzioMG/MinecraftFTP/wiki/wGet)
 
-* [Editing files](https://github.com/GuzioMG/MinecraftFTP/wiki/Feature-doesn-t-exist)
+* [Editing files](https://github.com/GuzioMG/MinecraftFTP/wiki/Feature-doesn't-exist)
 
-* [Unzipping](https://github.com/GuzioMG/MinecraftFTP/wiki/Feature-doesn-t-exist)
+* [Unzipping](https://github.com/GuzioMG/MinecraftFTP/wiki/Feature-doesn't-exist)
 
 ### Lists of things
 
@@ -34,6 +34,6 @@ _**Here's a list of all available pages:**_
 
 ### Developer's documentation
 
-* [API docs](https://github.com/GuzioMG/MinecraftFTP/wiki/Feature-doesn-t-exist)
+* [API docs](https://github.com/GuzioMG/MinecraftFTP/wiki/Feature-doesn't-exist)
 
 * [CONTRIBUTING.md](https://github.com/GuzioMG/MinecraftFTP/blob/master/CONTRIBUTING.md)
