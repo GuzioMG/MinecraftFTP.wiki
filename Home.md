@@ -1,14 +1,14 @@
 ## Welcome to the MinecraftFTP wiki!
 
-_**Here's the list of all available pages:**_
+_**Here's a list of all available pages:**_
 
 ### User documentation
 
-#### Reading Data
+#### Readonly-safe
 
 * [Navigating the FS](https://github.com/GuzioMG/MinecraftFTP/wiki/Navigating-the-FS)
 
-* [Getting contents of stuff](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
+* [Getting contents of stuff](https://github.com/GuzioMG/MinecraftFTP/wiki/Getting-contents-of-stuff)
 
 #### File Magamnent
 
