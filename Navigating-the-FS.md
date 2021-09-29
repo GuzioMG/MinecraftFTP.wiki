@@ -1,7 +1,7 @@
-Navigation is done, like on most OSs, via the `cd` command. The command, however, functions a bit differently compared to the `cd` command on Windows or Linux you might be familiar with. On top of that, we also provide the standard `pwd` and [`ls`](https://github.com/GuzioMG/MinecraftFTP/wiki/Getting-contents-of-stuff) to help with navigation.
+Navigation is done, like on most OSs, via the `cd` command. The command, however, functions a bit differently compared to the `cd` command on Windows or Linux you might be familiar with. On top of that, we also provide the standard `pwd` and [`ls`](https://github.com/GuzioMG/MinecraftFTP/wiki/Getting-contents-of-stuff#the-ls-command) to help with navigation.
 
 ## The PWD command
-It functions like any other PWD command. No params, no arguments, nothing. It just prints your location. Now if you read [this page](https://github.com/GuzioMG/MinecraftFTP/wiki/Getting-contents-of-stuff), you might be wondering: doesn't `ls` do the same thing on top of listing folders? Well... Yes, it does. But `pwd` gives you more info about how you got to your current position. Honestly, it's not that useful unless you got lost and in most cases, you should just use `ls`.
+It functions like any other PWD command. No params, no arguments, nothing. It just prints your location. Now if you read [this page](https://github.com/GuzioMG/MinecraftFTP/wiki/Getting-contents-of-stuff#the-ls-command), you might be wondering: doesn't `ls` do the same thing on top of listing folders? Well... Yes, it does. But `pwd` gives you more info about how you got to your current position. Honestly, it's not that useful unless you got lost and in most cases, you should just use `ls`.
 
 ## The CD command
 

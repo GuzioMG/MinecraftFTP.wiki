@@ -2,7 +2,7 @@
 
 _**Here's a list of all available pages:**_
 
-### User documentation
+### User documentation55
 
 #### Readonly-safe
 
@@ -12,28 +12,28 @@ _**Here's a list of all available pages:**_
 
 #### File Magamnent
 
-* [Moving things](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
+* [Moving things](https://github.com/GuzioMG/MinecraftFTP/wiki/MV)
 
-* [Copying things](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
+* [Copying things](https://github.com/GuzioMG/MinecraftFTP/wiki/CP)
 
-* [Removing things](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
+* [Removing things](https://github.com/GuzioMG/MinecraftFTP/wiki/MV)
 
 #### Writing Data
 
-* [Downloading files from the web](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
+* [Downloading files from the web](https://github.com/GuzioMG/MinecraftFTP/wiki/wGet)
 
-* [Editing files](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD1)
+* [Editing files](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD)
 
-* [Unzipping](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD1)
+* [Unzipping](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD)
 
 ### Lists of things
 
-* [Command list](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
+* [Command list](https://github.com/GuzioMG/MinecraftFTP/wiki/Commands)
 
-* [Permission list](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD2)
+* [Permission list](https://github.com/GuzioMG/MinecraftFTP/wiki/Perms)
 
 ### Developer's documentation
 
-* [API docs](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD1)
+* [API docs](https://github.com/GuzioMG/MinecraftFTP/wiki/TBD)
 
 * [CONTRIBUTING.md](https://github.com/GuzioMG/MinecraftFTP/blob/master/CONTRIBUTING.md)
